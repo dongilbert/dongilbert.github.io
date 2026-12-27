@@ -1,0 +1,165 @@
+/* dongilbert.net — dark, simple, readable */
+
+:root {
+  --bg: #14161a;
+  --panel: #1c1f26;
+  --text: #dcdfe4;
+  --muted: #8b93a3;
+  --accent: #e8a33d;
+  --link: #7fb4d9;
+  --border: #2a2e37;
+}
+
+* { box-sizing: border-box; }
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 0 1.25rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+
+/* ---- header ---- */
+
+.site-header {
+  padding: 1.5rem 0 1rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.site-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 1.25rem;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+/* ---- links ---- */
+
+a { color: var(--link); }
+a:hover { color: var(--accent); }
+
+/* ---- main content ---- */
+
+main { min-height: 60vh; }
+
+.intro {
+  color: var(--muted);
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.post-list h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.post-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-title {
+  font-weight: 600;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.post-list time {
+  color: var(--muted);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+/* ---- posts ---- */
+
+.post header { margin-bottom: 2rem; }
+
+.post h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.post header time {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.post-body h2 { margin-top: 2.25rem; }
+.post-body img { max-width: 100%; }
+.post-body blockquote {
+  margin-left: 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+.post-body code {
+  background: var(--panel);
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+.post-body pre {
+  background: var(--panel);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.post-body pre code { background: none; padding: 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+/* ---- footer ---- */
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}

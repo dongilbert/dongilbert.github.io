@@ -1,0 +1,12 @@
+{
+  "name": "dongilbert.net",
+  "private": true,
+  "description": "Static site build — no framework, just Markdown to HTML.",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node build.js && python3 -m http.server 8000 --directory _site"
+  },
+  "dependencies": {
+    "marked": "15.0.12"
+  }
+}
