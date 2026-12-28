@@ -169,6 +169,10 @@ main { min-height: 60vh; }
   border-bottom: 1px solid var(--border);
 }
 
+.book:last-child {
+  border-bottom: none;
+}
+
 .book-cover {
   width: 150px;
   flex-shrink: 0;

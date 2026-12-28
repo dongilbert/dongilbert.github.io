@@ -1,18 +1,18 @@
 # dongilbert.net
 
-A simple, dark-themed static site. No framework — just Markdown posts
+A simple, dark-themed static site. No framework - just Markdown posts
 converted to HTML by a small Node build script.
 
 ## Layout
 
-- `posts/` — current blog posts (Markdown, deployed to the site)
-- `about.md` — the About page source
-- `archive/` — old posts from 2013–2014 (from the `master` branch's `_posts/`),
+- `posts/` - current blog posts (Markdown, deployed to the site)
+- `about.md` - the About page source
+- `archive/` - old posts from 2013–2014 (from the `master` branch's `_posts/`),
   browsable on GitHub only, not deployed
-- `templates/` — HTML templates (`{{PLACEHOLDER}}` substitution, no templating engine)
-- `css/style.css` — the dark theme
-- `build.js` — renders everything into `_site/`
-- `.github/workflows/deploy.yml` — builds and deploys to GitHub Pages on push to `main`
+- `templates/` - HTML templates (`{{PLACEHOLDER}}` substitution, no templating engine)
+- `css/style.css` - the dark theme
+- `build.js` - renders everything into `_site/`
+- `.github/workflows/deploy.yml` - builds and deploys to GitHub Pages on push to `main`
 
 ## Local development
 
