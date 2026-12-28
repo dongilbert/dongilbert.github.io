@@ -82,6 +82,12 @@ for (const asset of ['css/style.css', 'CNAME']) {
   console.log('wrote', path.relative(ROOT, path.join(OUT_DIR, asset)));
 }
 
+fs.mkdirSync(path.join(OUT_DIR, 'img'), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, 'img'))) {
+  fs.copyFileSync(path.join(ROOT, 'img', f), path.join(OUT_DIR, 'img', f));
+  console.log('wrote', path.relative(ROOT, path.join(OUT_DIR, 'img', f)));
+}
+
 // ---- Posts --------------------------------------------------------------
 
 const posts = fs.readdirSync(POSTS_DIR)
